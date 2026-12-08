@@ -1,5 +1,5 @@
 title: "Making Journal"
-description: "A weekly journal for DES240: Designing with Data"
+description: "A weekly journal for DESIGN 240: Designing with Data"
 
 # GitHub Pages uses Jekyll —  this is the minimal config needed.
 remote_theme: pages-themes/minimal@v0.2.0

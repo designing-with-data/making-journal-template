@@ -3,7 +3,7 @@ layout: default
 title: Home
 ---
 
-# Making Journal for DES240
+# Making Journal for DESIGN 240
 
 *Write a short introduction about yourself and this course here. What are you hoping to learn and achieve? What's your background as a designer? What are your interests as a designer?*
 
