@@ -84,3 +84,7 @@ Or, if you need an inline embed, use a small HTML snippet:
 
 - **Site title and description:** Edit `_config.yml`.
 - **Theme:** The default is `minimal`. You can change `remote_theme` in `_config.yml` to any [supported GitHub Pages theme](https://pages.github.com/themes/).
+
+## Licence
+
+This template is free to use and adapt. The default site theme is [Minimal](https://github.com/pages-themes/minimal), released under CC0.
